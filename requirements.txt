@@ -1,0 +1,6 @@
+requests
+pandas
+streamlit
+geopandas
+folium
+streamlit_folium
